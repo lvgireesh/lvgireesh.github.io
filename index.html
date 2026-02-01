@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>L V Gireesh | Portfolio</title>
+
+  <style>
+    :root {
+  --bg: #ffffff;
+  --card: #ffffff;
+  --text: #1f2937;      /* dark gray, not harsh black */
+  --muted: #4b5563;
+  --accent: #1d4ed8;    /* professional resume-blue */
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", system-ui, sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      color: var(--muted);
+      max-width: 600px;
+      font-size: 1.1rem;
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: #ffffff;
+      border-bottom: 1px solid #e5e7eb;
+      backdrop-filter: blur(8px);
+      padding: 1rem;
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      z-index: 100;
+<a href="#projects">Projects</a>
+
+    }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    section {
+      padding: 4rem 1.5rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+      border-left: 4px solid var(--accent);
+      padding-left: 0.75rem;
+    }
+
+    .card {
+  background: var(--card);
+  padding: 1.5rem;
+  border-radius: 6px;
+  margin-bottom: 1.5rem;
+  border: 1px solid #e5e7eb;
+    }
+
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    li::before {
+      content: "• ";
+      color: var(--accent);
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2.3rem;
+      }
+   .resume-btn {
+  margin-top: 1.5rem;
+  display: inline-block;
+  padding: 0.7rem 1.5rem;
+  border: 1px solid var(--accent);
+  color: white;
+  background: var(--accent);
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.resume-btn:hover {
+  background: #ffffff;
+  color: var(--accent);
+}
+ }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header>
+    <h1>L V Gireesh</h1>
+<p>Engineering graduate with a strong interest in technology, problem-solving, and continuous learning.</p>
+
+<a href="Resume-L-V-Gireesh.pdf" class="resume-btn" download>
+  Download Resume
+</a>
+
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+      <p>
+  I am a B.Tech graduate in Aerospace Engineering from the University of Petroleum and Energy Studies, Dehradun.
+  I have a strong academic foundation and a keen interest in technology-driven problem solving.
+</p>
+
+<p>
+  Alongside my core engineering background, I have been actively building skills in Python, artificial intelligence,
+  and data-driven technologies through structured online coursework and hands-on practice.
+</p>
+
+<p>
+  I am currently seeking entry-level opportunities or academic pathways where I can apply my analytical skills,
+  continue learning, and grow into a competent engineering or technology professional.
+</p>
+
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+
+    <div class="card">
+      <strong>B.Tech in Aerospace Engineering</strong><br/>
+      University of Petroleum and Energy Studies, Dehradun<br/>
+      <span class="muted">2017 – 2021 | CGPA: 7.46</span>
+    </div>
+
+    <div class="card">
+      <strong>Class 12</strong><br/>
+      Kendriya Vidyalaya, Nagercoil<br/>
+      <span class="muted">2016 | 87%</span>
+    </div>
+
+    <div class="card">
+      <strong>Class 10</strong><br/>
+      Kendriya Vidyalaya, Nagercoil<br/>
+      <span class="muted">2014 | 8.8 CGPA</span>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="grid">
+      <div class="card">CATIA V5</div>
+      <div class="card">Office 365</div>
+      <div class="card">Writing & Editing</div>
+      <div class="card">Python (Basics)</div>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <div class="card">
+      <ul>
+        <li>Programming for Everybody (Python) – University of Michigan (Coursera)</li>
+        <li>AI Workflow: ML, Visual Recognition & NLP – IBM (Coursera)</li>
+      </ul>
+    </div>
+  </section>
+
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="card">
+      <p>📧 Email: <a href="mailto:lvgireesh@gmail.com" style="color: var(--accent);">lvgireesh@gmail.com</a></p>
+<p>💻 GitHub: 
+  <a href="https://github.com/lvgireesh" target="_blank" style="color: var(--accent);">
+    github.com/lvgireesh
+  </a>
+</p>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 L V Gireesh • Personal Portfolio
+  </footer>
+
+</body>
+</html>
